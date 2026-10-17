@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "template_version": "3a528c553883e59d7cfa",
+  "page_size": 20,
+  "site_id": "d7cf0c04c6a6e357b1bdeb3d",
+  "owner": "mbhpfdkpa",
+  "repo": "page-f9839b5e4443525bd0084f00",
+  "title": "骨朵摸您(MuaCloud)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "f9839b5e4443525bd0084f00",
+      "a": "骨朵摸您(MuaCloud)",
+      "b": "",
+      "entity": "骨朵摸您(MuaCloud)",
+      "brand": "骨朵摸您(MuaCloud)",
+      "separator": "",
+      "path": "index.html",
+      "hash": "22158d83d166f91f488b6664a63250d5bfa2c25c3276466606edf46ea0950cbf",
+      "content": {
+        "keyword1": "骨朵摸您(MuaCloud)",
+        "keyword2": "",
+        "primary_entity": "骨朵摸您(MuaCloud)",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "MuaCloud 骨朵摸您，一个以工程师执念打磨的网络加速服务。从 2021 年的旧笔记本起步，记录每一次延迟下降与节点扩张的真实故事。",
+          "AI_DESCRIPTION": "MuaCloud 骨朵摸您，一个以工程师执念打磨的网络加速服务。从 2021 年的旧笔记本起步，记录每一次延迟下降与节点扩张的真实故事。"
+        },
+        "_brand_page": {
+          "version": 3,
+          "body": "<style>\n*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}\nhtml{}\nbody{background:#faf4e8;color:#2a0e0e;font-family:Georgia,\"Iowan Old Style\",\"Palatino Linotype\",\"Songti SC\",serif;line-height:1.75;font-size:17px;-webkit-font-smoothing:antialiased}\n@media(max-width:760px){body{font-size:16px}}\na{color:#7a1530;text-decoration:underline;text-underline-offset:2px}\nstrong{font-weight:700}\nh1,h2,h3{font-weight:700;line-height:1.25;letter-spacing:.01em}\nmain{max-width:880px;margin:0 auto;padding:0 28px 160px}\nsection{margin-top:84px}\n.kicker{display:inline-block;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#7a1530;font-family:\"Helvetica Neue\",Arial,sans-serif;margin-bottom:10px}\n.lede{font-size:22px;line-height:1.55;margin-bottom:18px;color:#3a1212}\n@media(max-width:760px){.lede{font-size:19px}}\n\n/* Hero 时间线 */\n.hero{padding-top:56px}\n.hero h1{font-size:38px;max-width:740px;margin-bottom:24px}\n@media(max-width:760px){.hero h1{font-size:29px}}\n.timeline{border-left:2px solid #7a1530;padding:6px 0 6px 24px;margin-top:28px}\n.t-item{position:relative;margin-bottom:34px}\n.t-item:last-child{margin-bottom:0}\n.t-item::before{content:\"\";position:absolute;left:-31px;top:6px;width:12px;height:12px;border-radius:50%;background:#7a1530;border:2px solid #faf4e8}\n.t-date{font-family:\"Helvetica Neue\",Arial,sans-serif;font-size:13px;letter-spacing:.12em;color:#7a1530;margin-bottom:4px}\n.t-title{font-size:18px;font-weight:700;margin-bottom:4px}\n.t-body{font-size:16px;color:#4a2222}\n\n/* 卡片：左侧色条 */\n.card{border-left:5px solid #7a1530;padding:16px 20px 18px;margin-bottom:22px;background:#f3e8d6}\n.card h3{margin-bottom:8px;font-size:19px}\n.card p{margin-bottom:6px}\n.card ul{list-style:none;margin-top:8px}\n.card li{position:relative;padding-left:18px;margin-bottom:5px}\n.card li::before{content:\"—\";position:absolute;left:0;color:#7a1530}\n\n/* 套餐：阶梯式递进 */\n.plans{margin-top:96px}\n.plans h2{font-size:28px;margin-bottom:14px}\n.plan-intro{margin-bottom:30px;color:#4a2222}\n.plan-tier{background:#f3e8d6;border-left:5px solid #7a1530;padding:22px 24px;margin-bottom:20px}\n.plan-tier:nth-child(3){margin-left:24px}\n.plan-tier:nth-child(4){margin-left:48px}\n.plan-tier:nth-child(5){margin-left:72px}\n@media(max-width:760px){\n.plan-tier:nth-child(n){margin-left:0}\n}\n.plan-tier.featured{background:#7a1530;color:#faf4e8;border-left:5px solid #c8a36a}\n.plan-tier.featured .plan-price,.plan-tier.featured .plan-annual{color:#faf4e8}\n.plan-tier.featured h3{color:#faf4e8}\n.plan-name{font-size:14px;letter-spacing:.16em;text-transform:uppercase;font-family:\"Helvetica Neue\",Arial,sans-serif;color:#7a1530;margin-bottom:6px}\n.plan-tier.featured .plan-name{color:#c8a36a}\n.plan-tier h3{font-size:24px;margin-bottom:10px}\n.plan-price{font-size:22px;font-weight:700;margin-bottom:4px}\n.plan-annual{font-size:14px;color:#4a2222;margin-bottom:14px}\n.plan-feat{list-style:none}\n.plan-feat li{position:relative;padding-left:18px;margin-bottom:6px;font-size:15px}\n.plan-feat li::before{content:\"·\";position:absolute;left:4px;color:#7a1530;font-weight:700}\n.plan-tier.featured .plan-feat li::before{color:#c8a36a}\n\n/* FAQ 分组 */\n.faq{margin-top:96px}\n.faq h2{font-size:28px;margin-bottom:24px}\n.faq-group{margin-bottom:40px}\n.faq-group h3{font-size:20px;color:#7a1530;margin-bottom:14px;padding-bottom:6px;border-bottom:1px solid #d9c4a0}\n.faq-q{font-weight:700;margin-bottom:6px;margin-top:16px;font-size:17px}\n.faq-a{color:#3a1212;margin-bottom:18px;font-size:16px}\n\n/* 底部导航 */\n.footnav{position:fixed;bottom:0;left:0;right:0;background:#2a0e0e;color:#faf4e8;padding:12px 16px;text-align:center;font-family:\"Helvetica Neue\",Arial,sans-serif;font-size:14px;z-index:50;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px}\n.footnav a{color:#faf4e8;text-decoration:none;padding:4px 2px;border-bottom:1px solid transparent}\n.footnav a:hover{border-bottom-color:#c8a36a}\n.footnav .sep{opacity:.4}\n@media(max-width:600px){\n.footnav{font-size:12px;gap:4px 10px;padding:10px 8px}\n.footnav .sep{display:none}\n}\n.coda{margin-top:70px;padding-top:24px;border-top:1px solid #d9c4a0;font-size:14px;color:#5a3232;text-align:center}\n</style><main>\n<header class=\"hero\">\n<span class=\"kicker\">专栏 · MuaCloud 的三年</span>\n<h1>骨朵摸您(MuaCloud) · 骨朵摸您 MuaCloud：从一行代码到全球互联</h1>\n<p class=\"lede\">这并非一家以营销见长的服务商。它更像一位执拗的工程师，把延迟曲线当作散文来书写，把每一次节点扩张记入日记。以下是它从 2021 年走到今天留下的真实痕迹。</p>\n<div class=\"timeline\" aria-label=\"品牌时间线\">\n<div class=\"t-item\">\n<div class=\"t-date\">2021 · 春</div>\n<div class=\"t-title\">旧笔记本上的第一行配置</div>\n<p class=\"t-body\">创始人在杭州的一间出租屋里，用一台 2015 年的 ThinkPad 写下第一份代理转发配置。没有名字，只有一张 Excel 表，记录着三天内自测的 **47** 条线路延迟。</p>\n</div>\n<div class=\"t-item\">\n<div class=\"t-date\">2021 · 冬</div>\n<div class=\"t-title\">第一批非亲友用户</div>\n<p class=\"t-body\">论坛上一位陌生人付了 **¥12**，成为第一位真正的付费用户。他在留言里写：\"比我之前用的那家稳一点。\"这句话被打印出来，贴在工位上方整整一年。</p>\n</div>\n<div class=\"t-item\">\n<div class=\"t-date\">2022 · 夏</div>\n<div class=\"t-title\">东京机房落地</div>\n<p class=\"t-body\">首个海外自建节点在东京上线。当晚团队四个人吃了一顿寿司外卖，把监控大屏投在客厅墙上，盯着 **120 分钟**内零掉线的曲线沉默了很久。</p>\n</div>\n<div class=\"t-item\">\n<div class=\"t-date\">2023 · 秋</div>\n<div class=\"t-title\">IPLC 专线接入</div>\n<p class=\"t-body\">与一家二级运营商谈下首条 IPLC 专线。合同传真回来的那天，办公室的打印机坏了，三个人蹲在便利店传真机前等到深夜十一点。</p>\n</div>\n<div class=\"t-item\">\n<div class=\"t-date\">2024 · 至今</div>\n<div class=\"t-title\">三档套餐与一种态度</div>\n<p class=\"t-body\">如今 MuaCloud 对外公开三档套餐。不做终身卡，不做抽奖，不做裂变返佣。它只相信一件事：让每一兆流量都配得上用户付的那块钱。</p>\n</div>\n</div>\n</header>\n\n<section class=\"plans\" id=\"plans\">\n<span class=\"kicker\">订阅方案</span>\n<h2>三档阶梯，按真实需求分层</h2>\n<p class=\"plan-intro\">MuaCloud 不相信\"一档通吃\"。日常浏览、重度流媒体、团队共享，三者对带宽与节点池的要求截然不同。以下三档，从左至右逐级递进，价格与权益一一对应。</p>\n\n<article class=\"plan-tier\">\n<div class=\"plan-name\">第一档 · 入门</div>\n<h3>基础版</h3>\n<div class=\"plan-price\">¥15 / 月</div>\n<div class=\"plan-annual\">按年付 ¥150 / 年</div>\n<ul class=\"plan-feat\">\n<li>每月 **100GB** 流量额度</li>\n<li>支持 **3** 台设备同时在线</li>\n<li>普通线路节点池，覆盖主流区域</li>\n<li>基础流媒体解锁</li>\n<li>邮件工单响应，通常 **24 小时**内回复</li>\n</ul>\n</article>\n\n<article class=\"plan-tier featured\">\n<div class=\"plan-name\">第二档 · 推荐</div>\n<h3>旗舰版</h3>\n<div class=\"plan-price\">¥35 / 月</div>\n<div class=\"plan-annual\">按年付 ¥350 / 年</div>\n<ul class=\"plan-feat\">\n<li>每月 **300GB** 流量额度</li>\n<li>支持 **5** 台设备同时在线</li>\n<li>全节点原生流媒体解锁</li>\n<li>IPLC 专线，针对游戏与低延迟场景优化</li>\n<li>7×24 优先工单通道，平均 **15 分钟**首次响应</li>\n</ul>\n</article>\n\n<article class=\"plan-tier\">\n<div class=\"plan-name\">第三档 · 团队</div>\n<h3>团队版</h3>\n<div class=\"plan-price\">¥85 / 月</div>\n<div class=\"plan-annual\">按年付 ¥850 / 年</div>\n<ul class=\"plan-feat\">\n<li>每月 **1000GB** 流量额度</li>\n<li>支持 **20** 台设备同时在线</li>\n<li>VIP 专属高带宽节点池</li>\n<li>支持企业定制路由与分流规则</li>\n<li>专属客户经理一对一对接</li>\n</ul>\n</article>\n</section>\n\n<section class=\"faq\" id=\"faq\">\n<span class=\"kicker\">读者来信</span>\n<h2>常见问题，按主题分组作答</h2>\n\n<div class=\"faq-group\">\n<h3>关于订阅与计费</h3>\n<div class=\"faq-q\">能否先试用再决定？</div>\n<p class=\"faq-a\">MuaCloud 目前不提供免费试用。原因很简单：试用节点一旦开放，会成为滥用与嗅探的首要目标，反而拖累付费用户的体验。若你是首次订阅且在 **72 小时**内觉得不合适，可凭使用记录申请全额退还——这条政策写在服务条款第 4 条里。</p>\n\n<div class=\"faq-q\">流量按自然月重置吗？</div>\n<p class=\"faq-a\">是的。每月 **1 日 00:00**（北京时间）重置。未使用完的流量不结转。我们认为结转机制会让用户在月末陷入\"赶流量\"的焦虑，这违背了订阅的初衷。</p>\n\n<div class=\"faq-q\">可以随时升级或降级吗？</div>\n<p class=\"faq-a\">升级即时生效，按剩余天数比例补差价。降级则在下一个计费周期生效，当前周期保持原档位不变。我们不鼓励频繁升降级，但不会设置任何门槛阻拦。</p>\n</div>\n\n<div class=\"faq-group\">\n<h3>关于节点与线路</h3>\n<div class=\"faq-q\">基础版和旗舰版的节点有什么区别？</div>\n<p class=\"faq-a\">基础版使用公共节点池，与所有基础版用户共享。旗舰版在此基础上额外接入 IPLC 专线节点，这类节点不经过公网跳跃，延迟与稳定性显著更优，尤其适合实时游戏与高清会议。</p>\n\n<div class=\"faq-q\">支持哪些客户端？</div>\n<p class=\"faq-a\">我们提供通用订阅链接，兼容主流代理客户端。Windows、macOS、Android、iOS 平台均有对应的开源或第三方客户端可使用。具体推荐配置见订阅后台的\"使用指南\"页面。我们不强制用户安装自有软件——订阅链接是通用的，工具的选择权交还给你。</p>\n\n<div class=\"faq-q\">节点列表会经常变动吗？</div>\n<p class=\"faq-a\">节点池每季度评估一次。新增或下线节点会在订阅后台公告栏提前 **7 天**预告。我们不会在凌晨悄然下线某个节点而不通知——这条规矩从 2022 年起执行至今。</p>\n</div>\n\n<div class=\"faq-group\">\n<h3>关于隐私与日志</h3>\n<div class=\"faq-q\">你们记录哪些信息？</div>\n<p class=\"faq-a\">仅记录订阅到期时间、当月已用流量、最近一次连接的时间戳。不记录访问目标、不记录 DNS 查询、不记录内容 payload。服务器磁盘上的连接日志在 **24 小时**后自动清除。</p>\n\n<div class=\"faq-q\">收到合规请求会如何处理？</div>\n<p class=\"faq-a\">在法律强制范围内配合。但由于我们本身不存储用户访问行为数据，能提供的信息极为有限。这一点我们会在透明度报告中逐年披露。</p>\n</div>\n</section>\n\n<footer class=\"coda\">\n<p>骨朵摸您 MuaCloud · 一份关于延迟的执念</p>\n</footer>\n</main>\n\n<nav class=\"footnav\" aria-label=\"页面导航\">\n<a href=\"#plans\">订阅方案</a>\n<span class=\"sep\">·</span>\n<a href=\"#faq\">常见问题</a>\n<span class=\"sep\">·</span>\n<a href=\"#\">使用指南</a>\n<span class=\"sep\">·</span>\n<a href=\"#\">服务条款</a>\n<span class=\"sep\">·</span>\n<a href=\"#\">透明度报告</a>\n</nav>",
+          "hash": "49ed89b4cc81d9ad76c0ae7ee4c1f0a3e0c855624ac9f326a2d36244fc4d00c1",
+          "seo": {
+            "title": "骨朵摸您 MuaCloud · 从一行代码到全球互联",
+            "keywords": "MuaCloud,骨朵摸您,网络加速,专线,IPLC,流媒体解锁,多设备协同",
+            "description": "MuaCloud 骨朵摸您，一个以工程师执念打磨的网络加速服务。从 2021 年的旧笔记本起步，记录每一次延迟下降与节点扩张的真实故事。"
+          },
+          "provider": "grok",
+          "model": "glm-5.3",
+          "design": {
+            "no": "597",
+            "hero": "6 纵向时间线引入",
+            "palette": "8 酒红配象牙白",
+            "nav": "4 底部固定式文字导航",
+            "card": "4 左侧色条标记",
+            "plans_view": "3 阶梯式递进排列",
+            "faq_view": "3 按主题分组",
+            "tone": "4 专栏作者式叙述",
+            "order": "首屏优先，其余区块由 AI 根据已选构图和信息关系安排"
+          }
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "hndaocaorenly.cn",
+    "host": "p-4857112b29.hndaocaorenly.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "b467393a6d4f8b0df7eea351501782eafbaa3e6ebb57d0b51948c027a961b89a",
+    "sitemap.xml": "2664be620a12c4b6858e98c6686f59e775a7cd40106c75cff5ab76e513a5ce9d",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "c536ebecc7d40519e88863e43798e48fce34c82c2dfc8159e264a19acc350b1b",
+    "robots.txt": "27bd9cea73e8d948b38c13f3ac9de8236fe0f556b55e891a26d68981c345365e",
+    "3d8304fa751f18fca7772695f210bea5.txt": "45db351a253a0090857629f4f06eb28d3b71e30d05ed564893b5bb8f50e74485"
+  },
+  "revision": "c26c248f14d32c970274e629b122f4aae61391fcf7f6c00c5b98538801f59c52"
+}
